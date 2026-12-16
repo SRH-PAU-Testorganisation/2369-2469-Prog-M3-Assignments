@@ -1,3 +1,4 @@
+/// TODO: Sollte eine ExtraIngredient auch von Product erben?
 public class ExtraIngredient
 {
     private String name;
