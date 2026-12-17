@@ -45,7 +45,9 @@ public class Media
         if (title == null || title.isEmpty())
         {
             IO.println("Der Titel darf nicht leer sein!");
-            System.exit(1); // TODO: Exceptions?
+
+            // Hier werden wir später eine bessere Lösung finden, mit Fehlerfällen umzugehen!
+            System.exit(1);
         }
         this.title = title;
     }
